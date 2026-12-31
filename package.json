@@ -1,0 +1,49 @@
+{
+  "name": "@physmat/sql-equiv-cert-wasm",
+  "version": "1.0.0",
+  "description": "1.4 KB Kleene 3VL certifier catching LEFT JOIN NULL bugs, validating subquery unnesting & quantifying warehouse cloud savings.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PhysMat Lab <hello@physmatlab.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "cli.mjs",
+    "sql_equiv_cert_wasm.wasm",
+    "manifest.sha256.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "sql-equiv-cert-wasm": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "wasm",
+    "wasm32",
+    "zero-import",
+    "physmat",
+    "sql",
+    "equiv",
+    "cert"
+  ],
+  "homepage": "https://physmatlab.com/tools.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/physmat-lab/sql-equiv-cert-wasm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/physmat-lab/sql-equiv-cert-wasm/issues"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V3",
+  "id": "sql_equiv_cert_wasm",
+  "pkg_name": "sql-equiv-cert-wasm",
+  "wasm_file": "sql_equiv_cert_wasm.wasm",
+  "wasm_bytes": 1423,
+  "wasm_sha256": "7b06bb1e3ccc0542582918763ce7a5d2ed37d3f62c240c3c627295054c917930",
+  "zero_imports": true,
+  "sterile_leaks": 0
+}
